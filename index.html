@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم ومقهى أرابيسك | ARABESC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-utensils"></i>
+                أرابيسك <span>ARABESC</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">عن المطعم</a></li>
+                <li><a href="#menu">قائمة الطعام</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" id="home" data-aos="fade-zoom-in">
+        <div class="container">
+            <div class="hero-content">
+                <h1>مطعم ومقهى أرابيسك</h1>
+                <p>نقدم لكم تجربة فريدة تجمع بين الأصالة العربية الأصيلة والطابع العصري المميز، في أجواء مفعمة بالدفء والترحيب</p>
+                <a href="#menu" class="btn">تصفح قائمة الطعام</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">ما يميز أرابيسك</h2>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-zoom-in" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>أطباق عربية أصيلة</h3>
+                    <p>نقدم أشهى الأطباق العربية بوصفات أصلية ونكهات لا تضاهى</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-zoom-in" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>قهوة عربية مميزة</h3>
+                    <p>استمتع بقهوتنا العربية المميزة المحضرة بأيدي خبراء محترفين</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-zoom-in" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>أجواء موسيقية حية</h3>
+                    <p>أمسيات موسيقية حية تضيف لمسة ساحرة على تجربتنا</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-zoom-in" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>خدمة مميزة</h3>
+                    <p>فريق عمل مدرب يقدم لكم خدمة راقية مع الاهتمام بكل التفاصيل</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">عن مطعمنا</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>قصة أرابيسك</h2>
+                    <p>تأسس مطعم ومقهى أرابيسك عام 2015 بهدف تقديم تجربة طعام عربية أصيلة في إطار عصري أنيق. نحن نؤمن بأن الأصالة والحداثة يمكن أن تتعايشان في وئام تام.</p>
+                    <p>نحرص على اختيار أجود المكونات الطازجة والمستوردة من أفضل المصادر، ونقدمها في أطباق تجمع بين النكهات التقليدية والعرض العصري.</p>
+                    <p>في أرابيسك، لا نقدم الطعام فحسب، بل نقدم تجربة متكاملة تشمل الأجواء الدافئة، الموسيقى الحية، والخدمة المميزة التي تجعل من زيارتنا ذكرى لا تنسى.</p>
+                    <a href="#contact" class="btn">احجز طاولتك الآن</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="داخل مطعم أرابيسك">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">قائمة الطعام</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">الكل</button>
+                <button class="category-btn" data-category="appetizers">المقبلات</button>
+                <button class="category-btn" data-category="main">الأطباق الرئيسية</button>
+                <button class="category-btn" data-category="desserts">الحلويات</button>
+                <button class="category-btn" data-category="drinks">المشروبات</button>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item" data-category="main" data-aos="fade-zoom-in">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="منسف">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">المنسف الأردني</h4>
+                            <span class="menu-item-price">85 ر.س</span>
+                        </div>
+                        <p>لحم ضأن مطهو بلبن الجميد والأرز البسمتي، يقدم مع خبز الشراك</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="main" data-aos="fade-zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="كبسة">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">كبسة لحم</h4>
+                            <span class="menu-item-price">75 ر.س</span>
+                        </div>
+                        <p>أرز بسمتي مع لحم ضأن وتوابل الكبسة المميزة، يقدم مع صلصة الطماطم</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts" data-aos="fade-zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="كنافة">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">كنافة بالنابلسية</h4>
+                            <span class="menu-item-price">35 ر.س</span>
+                        </div>
+                        <p>كنافة نابلسية تقليدية محشوة بالجبن ومرشوة بالقشطة والعسل</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="drinks" data-aos="fade-zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="قهوة عربية">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">قهوة عربية</h4>
+                            <span class="menu-item-price">20 ر.س</span>
+                        </div>
+                        <p>قهوة عربية تقليدية مع الهيل، تقدم في دلة نحاسية</p>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="appetizers" data-aos="fade-zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="سلطة فتوش">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h4 class="menu-item-name">سلطة فتوش</h4>
+                            <span class="menu-item-price">28 ر.س</span>
+                        </div>
+                        <p>سلطة خضار طازجة مع خبز مقرمش وخل التوم والليمون</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">معرض الصور</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80" alt="ديكور المطعم">
+                </div>
+                <div class="gallery-item" data-aos="fade-zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1381&q=80" alt="أطباقنا المميزة">
+                </div>
+                <div class="gallery-item" data-aos="fade-zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="جلساتنا الداخلية">
+                </div>
+                <div class="gallery-item" data-aos="fade-zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="قهوتنا العربية">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">اتصل بنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>العنوان</h3>
+                            <p>شارع الملك فهد، حي العليا، الرياض، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>الهاتف</h3>
+                            <p dir="ltr">+966 11 123 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@arabesc.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>ساعات العمل</h3>
+                            <p>الأحد - الخميس: 4:00 مساءً - 1:00 صباحاً</p>
+                            <p>الجمعة - السبت: 1:00 ظهراً - 2:00 صباحاً</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>احجز طاولتك الآن</h3>
+                    <form id="reservationForm">
+                        <input type="text" placeholder="الاسم الكامل" required>
+                        <input type="email" placeholder="البريد الإلكتروني" required>
+                        <input type="tel" placeholder="رقم الهاتف" required>
+                        <input type="date" required>
+                        <input type="time" required>
+                        <input type="number" placeholder="عدد الأشخاص" min="1" required>
+                        <textarea placeholder="ملاحظات إضافية (اختياري)"></textarea>
+                        <button type="submit" class="btn">احجز الآن</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">أرابيسك <span>ARABESC</span></div>
+                    <p>مطعم ومقهى عربي يجمع بين الأصالة والطابع العصري، نقدم أشهى الأطباق العربية في أجواء دافئة ومميزة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-snapchat"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عن المطعم</a></li>
+                        <li><a href="#menu">قائمة الطعام</a></li>
+                        <li><a href="#gallery">معرض الصور</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-subscribe">
+                    <h3>اشترك في نشرتنا</h3>
+                    <p>كن أول من يعرف عن عروضنا الخاصة والفعاليات القادمة</p>
+                    <form id="subscribeForm">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit" class="btn">اشترك</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2025 مطعم ومقهى أرابيسك ARABESC</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
